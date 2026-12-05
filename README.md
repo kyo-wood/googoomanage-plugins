@@ -1,0 +1,1 @@
+# googoomanage-plugins
