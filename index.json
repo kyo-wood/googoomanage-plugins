@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-05T01:53:30Z",
+  "publisher": {
+    "name": "GoogooManage",
+    "keyId": "googoo-official-2026"
+  },
+  "plugins": [
+    {
+      "id": "com.googoomanage.antigravity",
+      "name": "Antigravity 账号切换",
+      "description": "为 Google Antigravity 提供多账号隔离与切换，可绑定 GoogooManage profile 的代理出口。",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "protocolVersion": 1,
+          "minHostVersion": "0.1.0",
+          "platforms": [
+            "windows-amd64"
+          ],
+          "url": "https://github.com/kyo-wood/googoomanage-plugins/releases/download/v2026.12.04/com.googoomanage.antigravity-0.1.0-windows-amd64.zip",
+          "sha256": "c1be6c45932e595fec63ee2f89617969a2da4043508bb4b3245fa531bf0f1f49",
+          "size": 3043388,
+          "publishedAt": "2026-12-05T01:53:30Z"
+        }
+      ]
+    }
+  ]
+}
